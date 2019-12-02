@@ -5,7 +5,9 @@ Este es un proyecto de articulación entre las materias Taller de Lenguajes II, 
  
 En un primer momento hablaremos de los requerimientos establecidos en el
 enunciado del proyecto y de las entrevistas con los docentes. Incluyendo las decisiones de diseño que tomamos, con su justificación.
+
 En un segundo momento realizaremos el desarrollo del trabajo detallando cada una de
 las etapas transitadas.
+
 Finalmente ponderaremos los aprendizajes que hemos adquirido en la elaboración del
 presente proyecto.
