@@ -13,4 +13,4 @@ Cabe mencionar la relación Realiza entre comentario y comentador, la cual indic
 
 Finalmente se decidió crear una relación “uno a uno” entre Administrador y Empresa.
 
-![Diagrama de Clases](C:\Users\Isabella\Escritorio\Proyecto_Paradigmas.png)
+![Diagrama de Clases](C:\Users\Isabella\Escritorio)
