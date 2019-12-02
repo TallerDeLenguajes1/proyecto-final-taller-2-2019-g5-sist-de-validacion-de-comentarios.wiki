@@ -1,4 +1,4 @@
-Luego de realizar la identificación de las clases y definir sus responsabilidades y
+![](C:\Users\Isabella\Desktop\Proyecto_Paradigmas)Luego de realizar la identificación de las clases y definir sus responsabilidades y
 características, se analizó la interrelación entre las distintas entidades del sistema y se procedió a diseñar el diagrama de clases (ver Figura). En esta fase se modificaron algunos aspectos de las clases para mejorar la calidad de la implementación en código.
 
 Se agregó una variable auto numérica para que de esta forma, en caso de requerirse la creación de un nuevo administrador, el atributo _id_administrador_ incremente de forma automática y de esta forma otorgarle un valor único a cada una de las instancias de esta clase.
